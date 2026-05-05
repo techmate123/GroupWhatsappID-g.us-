@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <style>
+    body { font-family: Arial, sans-serif; width: 390px; padding: 14px; background: #f7f7f7; color: #111; }
+    h1 { font-size: 18px; margin: 0 0 10px; }
+    .card { background: white; border: 1px solid #ddd; border-radius: 10px; padding: 12px; margin-bottom: 10px; }
+    .label { font-size: 12px; color: #666; margin-bottom: 4px; }
+    .value { font-family: Consolas, monospace; font-size: 13px; word-break: break-all; background: #f2f2f2; padding: 8px; border-radius: 7px; }
+    .title { font-size: 14px; font-weight: 600; }
+    button { border: 0; border-radius: 8px; padding: 10px 12px; cursor: pointer; font-weight: 700; }
+    .primary { background: #128c7e; color: white; width: 100%; margin-top: 8px; }
+    .secondary { background: #e9e9e9; color: #111; margin-top: 8px; width: 100%; }
+    .copy { background: #128c7e; color: white; margin-top: 8px; width: 100%; }
+    .warn { color: #9a6500; }
+    .error { color: #b00020; }
+    .ok { color: #087b5b; }
+    .status { font-size: 12px; margin-top: 8px; line-height: 1.35; }
+    .item { border-top: 1px solid #eee; padding-top: 10px; margin-top: 10px; }
+    .meta { font-size: 11px; color: #666; margin-top: 4px; word-break: break-word; }
+    .score { font-size: 11px; color: #128c7e; font-weight: 700; margin-top: 4px; }
+  </style>
+</head>
+<body>
+  <h1>WhatsApp Group ID Finder</h1>
+
+  <div class="card">
+    <div class="label">Conversation ouverte</div>
+    <div id="chatTitle" class="title">Détection automatique…</div>
+    <button id="copyBest" class="copy">Copier l’ID détecté</button>
+    <button id="togglePanel" class="secondary">Afficher / masquer le panneau persistant</button>
+    <button id="detect" class="primary">Relancer la détection</button>
+    <div id="status" class="status">Détection automatique au chargement du popup.</div>
+  </div>
+
+  <div class="card">
+    <div class="label">ID détecté</div>
+    <div id="bestId" class="value">—</div>
+    <div id="bestMeta" class="meta"></div>
+  </div>
+
+  <div class="card">
+    <div class="label">Autres IDs trouvés</div>
+    <div id="allIds">—</div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
